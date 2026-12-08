@@ -181,7 +181,8 @@ p:last-child{margin-bottom:0}
 .eyebrow__line{display:block;width:34px;height:1px;background:var(--gold)}
 
 .hero__title{
-  font-size:clamp(2.5rem, 11vw, 4.6rem);
+  font-size:clamp(2.15rem, 9.6vw, 4.6rem);
+  max-width:100%;
   font-weight:900;
   margin:0 0 18px;
   background:linear-gradient(180deg,#f0d9a2 0%, var(--gold) 55%, var(--gold-deep) 100%);
@@ -240,6 +241,8 @@ p:last-child{margin-bottom:0}
 /* --------------------------------- sections ------------------------------- */
 
 .section{padding-block:clamp(54px, 9vw, 104px);position:relative}
+section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 22px)}
+html{scroll-padding-top:calc(var(--header-h) + 22px)}
 .section--about{background:linear-gradient(180deg,#071c15 0%, #082117 100%)}
 .section--values{background:#082117}
 .section--group{background:linear-gradient(180deg,#082117 0%, #0a2419 55%, #082117 100%)}
